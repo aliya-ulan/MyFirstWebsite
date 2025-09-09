@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"> <!-- most widely used encoding on the web -->
+
+    <title>My First Webpage</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"> <!-- importing a font from GoogleFonts -->
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+
+            background-color: #fffbe7; 
+
+            margin-top: 40px;
+            margin-left: 200px; /* margins for white space in website design */
+        } 
+
+        button, input[type="submit"] {
+            font-size: 24px;       
+            padding: 16px 24px;   
+            background-color: #5079ff; 
+            color: white;      
+            border: none;        
+            border-radius: 8px;     
+        }
+
+        button:hover, input[type="submit"]:hover {
+            background-color: #6fb2ff; 
+        } 
+    </style>
+</head>
+<body>
+    <h1>Aliya Ulan</h1>
+
+    <h2>Course: Media Technologies</h2>
+
+    <h3>About Me:</h3>
+
+    <p>Hello! I'm Aliya, I'm a Media Technologies Sudent at AITU. My favorite fiction genre is detective.</p>
+
+    <h3>My Hobbies</h3>
+    <ol>
+        <li>Cooking</li>
+        <li>Drawing</li>
+        <li>Cycling</li>
+        <li>Watching TV shows</li>
+    </ol>
+
+    <h3>My Favorite Websites</h3>
+    <ul>
+        <li><a href="https://www.youtube.com">YouTube</a></li>
+        <li><a href="https://www.netflix.com">Netflix</a></li>
+        <li><a href="https://www.pinterest.com">Pinterest</a></li>
+    </ul>
+
+    <h3>My picture! </h3>
+    <img src="my_pic.jpg" alt="My photo" width="400"><br> <!-- break the line -->
+
+    <button>Click Me</button>
+
+    <h3>My weekly class schedule</h3>
+    <table border="1" cellpadding="20" cellspacing="4">
+        <tr>
+            <th>Subject</th>
+            <th>Day</th>
+            <th>Time</th>
+        </tr>
+        <tr>
+            <td>Cinematography & Digital Editing</td>
+            <td>Monday</td>
+            <td>14:00 - 15:50</td>
+        </tr>
+        <tr>
+            <td>Web Technologies 1 (Front End)</td>
+            <td>Tuesday</td>
+            <td>14:00 - 15:50</td>
+        </tr>
+        <tr>
+            <td>Foundation of Screenwriting</td>
+            <td>Thursday</td>
+            <td>14:00 - 14:50</td>
+        </tr>
+    </table>
+
+    <h3>My mood :D</h3>
+    <p>Today, I’m feeling excited 😄, a bit sleepy 😴 and ready to work hard 😼 to keep improving!</p>
+
+    <h3>Wanna be friends with me? Fill in this form!</h3>
+    <p>Don't talk to me if your favorite color is white</p>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="color">Favorite Color:</label>
+        <input type="color" id="color" name="color"><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>
